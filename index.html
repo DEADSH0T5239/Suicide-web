@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Life, Dignity & Hope | Suicide Awareness</title>
+  <meta name="description" content="Understanding suicide, reducing stigma, and valuing life through the lens of John Paul II's Theology of the Body.">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+  <!-- Google Font: Inter -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* ===== CSS RESET & BASE ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      line-height: 1.7;
+      color: #333;
+      background-color: #fdf8f4;
+    }
+
+    /* ===== HEADER & NAVIGATION ===== */
+    header {
+      background-color: #f9e4d4;
+      padding: 1.5rem 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: #c85a54;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 2rem;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #c85a54;
+    }
+
+    /* ===== HERO SECTION ===== */
+    .hero {
+      background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('your-background-image.jpg');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      text-align: center;
+      padding: 8rem 5%;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      max-width: 700px;
+      margin: 0 auto 2rem;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: #ff7f50;
+      color: white;
+      padding: 1rem 2.5rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.1rem;
+      transition: background-color 0.3s ease;
+    }
+
+    .btn:hover {
+      background-color: #e67044;
+    }
+
+    /* ===== MAIN CONTENT ===== */
+    .container {
+      max-width: 1200px;
+      margin: 4rem auto;
+      padding: 0 5%;
+    }
+
+    .section {
+      margin-bottom: 4rem;
+      background: white;
+      padding: 2.5rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
+
+    .section h2 {
+      color: #c85a54;
+      font-size: 2.2rem;
+      margin-bottom: 1.5rem;
+      text-align: center;
+    }
+
+    .section h3 {
+      color: #4a6fa5;
+      font-size: 1.5rem;
+      margin: 1.5rem 0 1rem;
+    }
+
+    .section h4 {
+      font-size: 1.2rem;
+      margin: 1.2rem 0 0.8rem;
+      color: #333;
+    }
+
+    .section p, .section ul {
+      font-size: 1.1rem;
+      margin-bottom: 1.2rem;
+    }
+
+    .section ul {
+      padding-left: 1.5rem;
+    }
+
+    .section li {
+      margin-bottom: 0.8rem;
+    }
+
+    .quote {
+      font-style: italic;
+      color: #555;
+      border-left: 4px solid #c85a54;
+      padding: 1rem;
+      margin: 1rem 0;
+      background: #fdf8f4;
+      border-radius: 5px;
+    }
+
+    .contact-box {
+      background: #e8f4f8;
+      padding: 1.5rem;
+      border-radius: 8px;
+      margin: 1rem 0;
+    }
+
+    .contact-box h4 {
+      color: #2a6f97;
+      margin-bottom: 0.8rem;
+    }
+
+    .app-box {
+      background: #f0f8ff;
+      padding: 1.5rem;
+      border-radius: 8px;
+      border: 1px solid #b3d9ff;
+      margin: 1rem 0;
+    }
+
+    .app-box h4 {
+      color: #0066cc;
+    }
+
+    /* ===== RESOURCES & CONTACT ===== */
+    .resources-box {
+      background-color: #f9e4d4;
+      padding: 2rem;
+      border-radius: 10px;
+      margin-top: 2rem;
+    }
+
+    .resources-box h4 {
+      color: #c85a54;
+      margin-bottom: 1rem;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background-color: #c85a54;
+      color: white;
+      text-align: center;
+      padding: 2rem 5%;
+      margin-top: 3rem;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        gap: 1rem;
+        text-align: center;
+      }
+
+      nav ul {
+        justify-content: center;
+      }
+
+      .hero h1 {
+        font-size: 2.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">Life & Dignity</div>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#facts">Global Facts</a></li>
+        <li><a href="#theology">Theology of the Body</a></li>
+        <li><a href="#support">Warning Signs & Support</a></li>
+        <li><a href="#prevention">Prevention & Growth</a></li>
+        <li><a href="#resources">Resources</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <h1>Where Life Meets Dignity</h1>
+    <p>Understanding suicide, reducing stigma, and valuing life through the lens of John Paul II's Theology of the Body.</p>
+    <a href="#facts" class="btn">Learn More</a>
+  </section>
+
+  <div class="container">
+
+    <!-- OBJECTIVE -->
+    <section class="section">
+      <h2>Our General Objective</h2>
+      <ul>
+        <li>To provide accurate information about suicide.</li>
+        <li>To reduce stigma and misunderstanding.</li>
+        <li>To teach skills on how to support others.</li>
+        <li>To ground the value of life in John Paul II's Theology of the Body.</li>
+      </ul>
+    </section>
+
+    <!-- GLOBAL FACTS -->
+    <section class="section" id="facts">
+      <h2>General Facts Worldwide</h2>
+      <ul>
+        <li>More than <strong>720,000 people die by suicide every year</strong> — that is 1 person every 40 seconds.</li>
+        <li>Suicide is the <strong>3rd leading cause of death among young people aged 15–29</strong> globally.</li>
+        <li>About <strong>73% of suicides happen in low- and middle-income countries</strong>.</li>
+        <li>For every suicide, there are <strong>estimated 20 suicide attempts</strong>.</li>
+        <li>Risk factors include loneliness, loss, discrimination, financial problems, mental health conditions, and trauma.</li>
+        <li>Suicide is preventable with timely help, support, and intervention.</li>
+      </ul>
+    </section>
+
+    <!-- TOPIC 1 -->
+    <section class="section" id="theology">
+      <h2>Life, Dignity, and God's Design</h2>
+      <h3>The Reality of Modern Culture</h3>
+      <ul>
+        <li>Suicide has become a common "exit" from pain, showing the brokenness of modern culture, especially among youth.</li>
+        <li>Many struggle with deep loneliness, lack of purpose, and feelings of worthlessness.</li>
+        <li>This crisis is not only psychological but also spiritual, rooted in losing the understanding of human dignity.</li>
+      </ul>
+
+      <h3>The Theology of the Body Teachings</h3>
+      <ul>
+        <li>Every human life is a gift from God and has inherent dignity.</li>
+        <li>Life comes from God and is sustained by Him. No one has the right to destroy it, including our own life.</li>
+        <li>Dignity is not earned by success or appearance; it is given by God.</li>
+        <li>We are created for relationships and to love each other. We are not meant to live in isolation.</li>
+      </ul>
+
+      <div class="quote">
+        "The body, in fact, and it alone, is capable of making visible what is invisible: the spiritual and the divine."
+        <br>— Pope John Paul II, General Audience, Feb. 1980
+      </div>
+
+      <h3>The Problem of Isolation and Comparison</h3>
+      <ul>
+        <li>Social media often creates fake connections while increasing real loneliness and isolation.</li>
+        <li>Society judges people based on looks, grades, or popularity, leading to rejection.</li>
+        <li>When young people don't meet these standards, they feel worthless and hopeless.</li>
+        <li>Isolation damages identity and purpose, which can lead to despair.</li>
+      </ul>
+
+      <div class="quote">
+        "Man becomes the image of God not so much in the moment of solitude as in the moment of communion."
+        <br>— Pope John Paul II, General Audience, Nov. 14, 1979
+      </div>
+
+      <h3>Support from Philosophy and Ethics</h3>
+      <ul>
+        <li><strong>Aristotle (Nicomachean Ethics):</strong> "Happiness is the meaning and the purpose of life, the whole aim and end of human existence."</li>
+        <li>True happiness is found in virtue, love, and communion, not selfishness.</li>
+        <li><strong>Aristotle (On the Soul):</strong> "The soul is the first actuality of a natural body having life potentially."</li>
+        <li>This teaches the unity of body and soul of human life is both physical and spiritual, sacred and purposeful.</li>
+      </ul>
+    </section>
+
+    <!-- TOPIC 2 -->
+    <section class="section" id="support">
+      <h2>Warning Signs and Support Based on Authentic Love</h2>
+      <h3>Identifying Needs and Offering Support</h3>
+
+      <h4>Warning Signs:</h4>
+      <ul>
+        <li>Anxiety, deep sadness, or constant anger.</li>
+        <li>Withdrawal from friends and family.</li>
+        <li>Feelings of worthlessness or hopelessness.</li>
+        <li>Loss of interest in things they used to enjoy.</li>
+      </ul>
+
+      <h4>How to Help:</h4>
+      <ul>
+        <li>Listen actively and without judgment.</li>
+        <li>Remind them of their unique value and dignity as children of God.</li>
+        <li>Encourage professional and spiritual help.</li>
+        <li>Show them love as a total gift which is free, patient, and oriented to their good.</li>
+      </ul>
+
+      <h4>Local Resources in Belize:</h4>
+      <div class="contact-box">
+        <h4>Emergency Contacts</h4>
+        <ul>
+          <li>Police / Ambulance: 911 or 90</li>
+          <li>National Mental Health Helpline: +501-223-6866</li>
+          <li>Ministry of Health & Wellness Mental Health Services: +501-223-5416</li>
+          <li>Belize Family Life Association: +501-224-5531</li>
+          <li>Catholic Youth Organizations / Spiritual Support: Diocese of Belize City & Belmopan: +501-223-2330</li>
+        </ul>
+      </div>
+
+      <h4>Safe Life Guide App:</h4>
+      <div class="app-box">
+        <h4><i class="fas fa-mobile-alt"></i> Safe Life Guide</h4>
+        <p>A mobile application designed to provide immediate support, information, and guidance for mental health and crisis situations.</p>
+        <ul>
+          <li>Available for download on Android and iOS devices.</li>
+          <li>Features: Warning signs checklist, coping strategies, and direct access to local helplines.</li>
+          <li>Functions as a confidential pocket guide for safety and support.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- TOPIC 3 -->
+    <section class="section" id="prevention">
+      <h2>Self-Care and Vocation to Love</h2>
+      <h3>Prevention and Growth in Self-Dignity</h3>
+
+      <h4>Strategies for Prevention:</h4>
+      <ul>
+        <li>Build self-esteem based on being created in God's image.</li>
+        <li>Develop healthy relationships based on respect and love.</li>
+        <li>Care for your body and soul — the body is a temple of the Holy Spirit.</li>
+        <li>Self-care is both a right and a duty.</li>
+      </ul>
+
+      <h4>When There is Loss:</h4>
+      <ul>
+        <li>Grief is a natural process.</li>
+        <li>Faith helps us remember that God loves every person until the end.</li>
+        <li>We must support one another in healing.</li>
+      </ul>
+
+      <h4>Call to Action:</h4>
+      <ul>
+        <li>Be "bearers of joy and hope" as John Paul II encouraged.</li>
+        <li>Create environments where everyone feels valued and seen.</li>
+      </ul>
+    </section>
+
+    <!-- CONCLUSION -->
+    <section class="section">
+      <h2>Message of Hope</h2>
+      <ul>
+        <li>Even when you feel on the edge, your life matters.</li>
+        <li>You are worthy, you are loved, and you are not alone.</li>
+        <li>Your existence has an endless meaning.</li>
+        <li>We are created to live in love and communion, not in isolation.</li>
+      </ul>
+   
+
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Life & Dignity | Together, we uphold the value of life and love.</p>
+  </footer>
+
+</body>
+</html>
